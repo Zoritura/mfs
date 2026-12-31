@@ -2,6 +2,8 @@
 
 **Moon Runner** è un moderno web game in modalità *endless runner* a tema spaziale, sviluppato come parte della piattaforma **Moonbase Arcade**. I giocatori controllano un piccolo esploratore robotico che deve saltare le rocce lunari e percorrere la maggior distanza possibile sulla polvere della Luna.
 
+Gioco ancora in test. 
+
 La versione live del gioco è accessibile all'indirizzo IP: `http://16.171.242.107`
 
 ---
